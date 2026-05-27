@@ -1,0 +1,18 @@
+# Nortax Global
+
+> Nortax Global (nortaxflow.com) is a U.S.-licensed luxury auto dealership and international vehicle exporter. We sell, source, and ship luxury, performance, hybrid, and electric vehicles door-to-door to 150+ countries, and coordinate matching travel (flights, hotels) for international buyers.
+
+## Pages
+
+- [Home](/): Overview of dealership, exports, shipping, and travel services.
+- [Inventory](/inventory): Browse curated luxury, performance, hybrid, and EV vehicles ready for export.
+- [Request a Vehicle](/request-vehicle): Tell us what you're looking for — we'll source it from our global network.
+- [Shipping & Exports](/shipping): Door-to-door auto export, freight, and parcel logistics with full insurance.
+- [Tracking](/tracking): Live tracking for vehicle and cargo shipments.
+- [Flights](/flights): Worldwide flight reservations for international buyers and crew.
+- [Flight Tracking](/flight-tracking): Live flight status lookup.
+- [Hotels](/hotels): Curated hotel and holiday packages worldwide.
+- [About](/about): Company background, certifications, offices, and shipping partners.
+- [Contact](/contact): Speak to a specialist — phone, email, or message form.
+- [Privacy Policy](/privacy-policy): How we collect, use, and protect your information.
+- [Terms of Service](/terms): Terms governing use of nortaxflow.com.

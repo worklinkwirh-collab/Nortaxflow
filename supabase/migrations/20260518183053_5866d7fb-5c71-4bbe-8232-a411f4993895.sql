@@ -1,0 +1,1 @@
+ALTER TYPE public.brand_source ADD VALUE IF NOT EXISTS 'maersk';
